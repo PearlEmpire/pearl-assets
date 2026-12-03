@@ -1,0 +1,2 @@
+# pearl-assets
+Token Logo
